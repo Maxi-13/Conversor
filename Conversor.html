@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Conversor de Unidades :b</title>
+	<link rel = "stylesheet" href = "styles.css">
+</head>
+<body>
+	<div class = "container">
+		<h1>El Conversainador!!</h1>
+		<article>
+			<label for = "conversion">Seleccionar Tu conversion:</label>
+			<select name = "conversion" id = "conversion">
+				<option value = "KmMillas">Kilometros a Millas</option>
+				<option value = "FarCel">°Celcius a °Fahrenheit</option>
+				<option value = "KgLb">Kilogramos a Libras</option>
+				<option value = "DlCm3">Decilitros a CM3</option>
+			</select>
+		</article>
+		<article>
+			<h2>Valor que convertir:</h2>
+			<input type = "number" id = "valor1">
+			<button id = "calcular">Boton Convertidor</button>
+		</article>
+		<article>
+			<h2>Tu Valor ya convertido:</h2>
+			<span id = "valor2"></span>
+		</article>
+	</div>
+	<script src = "main.js"></script>
+
+</body>
+</html>
